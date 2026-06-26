@@ -1,0 +1,20 @@
+# Maven Build Files
+target/
+
+# TestNG & Extent Reports
+test-output/
+
+# Surefire Reports
+surefire-reports/
+
+# Eclipse Files
+.project
+.classpath
+.settings/
+
+# Logs
+*.log
+
+# OS Files
+.DS_Store
+Thumbs.db
