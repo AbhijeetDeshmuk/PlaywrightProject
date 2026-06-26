@@ -11,6 +11,7 @@ public class FirstTest extends BaseTest {
 		page.navigate("https://www.google.com/ncr");
 
 		System.out.println("The Page Title is :" + page.title());
+		System.out.println("The Page Title is :" + page.title());
 
 	}
 }
